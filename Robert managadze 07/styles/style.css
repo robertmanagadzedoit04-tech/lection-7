@@ -1,0 +1,24 @@
+@font-face {
+    font-family: "helvetica";
+    src: url(../fonts/Helvetica.ttf);
+}
+
+
+
+
+.navbar{z-index: 1;position: fixed; top:0;left: 0;right: 0;height:60px;display:flex;justify-content: flex-end;flex-direction: row;align-items: center;background-color: white;box-sizing: border-box;}
+.navbar-buttons{font-family: "helvetica";font-weight: 600;display: flex;gap: 50px;margin-right: 70px;color: #636060;}
+.hover-nav:hover{color:black ;transition: 0.5s;}
+.img-header{width: 100%;height: 1000px;}
+.header-img{position: relative;margin-top: 50px;margin-bottom: 70px;}
+.header-img-p{font-family: "helvetica";font-weight: 700;color: white;font-size: 700%;width:1000px;;position: absolute;top: 33%;left: 28%;}
+.header-img-p1{font-family: "helvetica";font-weight: 50;color: white;font-size: 150%;width: 700px;;position: absolute;top: 53%;left: 38%;}
+.info-cards-container{width: 1100px;display: flex;flex-direction: row;flex-wrap: wrap;justify-content: space-between;}
+.info-card{width: 350px;height: 300px;display: flex;flex-direction: column;justify-content: space-between;margin-bottom: 50px;}
+.info-card-img{width: 350px;height: 200px;border-radius: 3px ;}
+.info-card-p{font-family: "helvetica";font-weight: 400;color: #343232;font-size: 130%;}
+.info-card-text{font-family: "helvetica";font-weight: 400;color: #636060;font-size: 120%;}
+.container-for-cubes{display: flex;flex-direction: row-reverse;justify-content: center;gap: 150px;}
+.text-box{width: 300px;height: 220px;display: flex;flex-direction: column;justify-content: space-between;}
+.text-box-p{font-family: "helvetica";font-weight: 600;color: #010101;font-size: 200%;}
+.text-box-first{font-family: "helvetica";font-weight: 400;font-size: 150%;color: #636060;}
